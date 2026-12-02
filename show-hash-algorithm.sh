@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 # Prints the hash algorithm used by the Git repository this script is run in.
 set -eu
 
@@ -10,3 +10,5 @@ if [ "$algo" = "sha256" ]; then
 else
     echo "Object IDs are 40 hex characters (the default SHA-1 format)."
 fi
+
+echo "Current HEAD: $(git rev-parse HEAD)"
