@@ -2,6 +2,7 @@ name: Show hash algorithm
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 permissions:
