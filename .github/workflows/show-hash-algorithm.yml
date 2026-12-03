@@ -1,0 +1,15 @@
+name: Show hash algorithm
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  show-hash-algorithm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./show-hash-algorithm.sh
